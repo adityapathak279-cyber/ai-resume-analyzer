@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-mark">AI</span>
+                <div>
+                    <h1>AI Resume Analyzer</h1>
+                    <p>Professional resume analysis powered by intelligent scoring.</p>
+                </div>
+            </div>
+            <a class="github-button" href="https://github.com/adityapathak279-cyber/ai-resume-analyzer" target="_blank" rel="noopener">
+                View on GitHub
+            </a>
+        </header>
+
+        <main>
+            <section class="hero-card">
+                <div class="hero-copy">
+                    <p class="eyebrow">Resume Intelligence</p>
+                    <h2>Turn your resume into a career asset</h2>
+                    <p>Upload a PDF and get instant AI-backed analysis, skill insights, and employer match visuals with a clean digital dashboard.</p>
+                </div>
+                <div class="upload-panel">
+                    <label class="file-input-label" for="fileInput">Select resume PDF</label>
+                    <input type="file" id="fileInput" accept=".pdf">
+                    <button type="button" onclick="uploadResume()">Analyze Resume</button>
+                </div>
+            </section>
+
+            <section class="results-grid">
+                <div class="result-card highlight-card">
+                    <h3>Resume Score</h3>
+                    <div id="score" class="score-value">--</div>
+                </div>
+                <div class="result-card feedback-card">
+                    <h3>AI Feedback</h3>
+                    <p id="feedback">Upload a resume to receive actionable feedback and improvement tips.</p>
+                </div>
+            </section>
+
+            <section class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h4>Top Skills</h4>
+                    </div>
+                    <canvas id="skillChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h4>Company Match</h4>
+                    </div>
+                    <canvas id="companyChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
